@@ -1,0 +1,264 @@
+# AI-Human Attribution Log
+
+**Project**: [Your Project Name]
+**Started**: [YYYY-MM-DD]
+**Last Updated**: [YYYY-MM-DD]
+
+---
+
+## Role Definitions
+
+### Role Levels
+
+| Level | Symbol | Meaning | Weight |
+|-------|--------|---------|--------|
+| **Principal** | 👑 | Primary driver, decision-maker, creator | 3x |
+| **Support** | 🤝 | Helper, executor of others' ideas | 1x |
+| **Equal** | ⚖️ | Balanced collaboration, joint decisions | 2x |
+| **None** | ❌ | No participation in this phase | 0x |
+
+### Development Phases
+
+1. **Conceptualization** 💡
+   - Ideas, vision, requirements
+   - "What should we build?"
+
+2. **Analysis** 🔍
+   - Problem-solving, architecture, research
+   - "How should we build it?"
+
+3. **Implementation** 🛠️
+   - Writing code, configuration, assets
+   - "Building it"
+
+4. **Validation** ✅
+   - Testing, review, refinement
+   - "Did we build it right?"
+
+### Contribution Matrix Format
+
+```
+┌─────────────────────┬──────────────┬──────────────┐
+│ Phase               │ Human        │ AI           │
+├─────────────────────┼──────────────┼──────────────┤
+│ Conceptualization   │ [Role]       │ [Role]       │
+│ Analysis            │ [Role]       │ [Role]       │
+│ Implementation      │ [Role]       │ [Role]       │
+│ Validation          │ [Role]       │ [Role]       │
+└─────────────────────┴──────────────┴──────────────┘
+```
+
+---
+
+## Project Contributions
+
+**Last Updated**: [YYYY-MM-DD]
+
+### Overall Project Attribution
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                  CONTRIBUTION BREAKDOWN                     │
+├─────────────────────────────────────────────────────────────┤
+│                                                             │
+│  Human: ████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░ 40%     │
+│  AI:    ░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░████████ 60%     │
+│                                                             │
+├─────────────────────────────────────────────────────────────┤
+│  Phase              │  Human       │  AI                    │
+├─────────────────────────────────────────────────────────────┤
+│  Conceptualization  │  [Role]      │  [Role]                │
+│  Analysis           │  [Role]      │  [Role]                │
+│  Implementation     │  [Role]      │  [Role]                │
+│  Validation         │  [Role]      │  [Role]                │
+└─────────────────────────────────────────────────────────────┘
+```
+
+**Summary**:
+- **Total Features**: [N]
+- **Human-Dominated Features**: [N]
+- **AI-Dominated Features**: [N]
+- **Balanced Features**: [N]
+
+---
+
+## Detailed Contribution Log
+
+### Template Entry Format
+
+```markdown
+### YYYY-MM-DD: [Feature/Task Name]
+
+**Phase**: [Conceptualization] [Analysis] [Implementation] [Validation]
+
+| Role | Human Contribution | AI Contribution |
+|------|-------------------|------------------|
+| Conceptualization  | [Principal/Support/Equal/None] - [Brief description of what human did] | [Principal/Support/Equal/None] - [Brief description of what AI did] |
+| Analysis           | [Principal/Support/Equal/None] - [Brief description] | [Principal/Support/Equal/None] - [Brief description] |
+| Implementation     | [Principal/Support/Equal/None] - [Brief description] | [Principal/Support/Equal/None] - [Brief description] |
+| Validation         | [Principal/Support/Equal/None] - [Brief description] | [Principal/Support/Equal/None] - [Brief description] |
+
+**Deliverables**:
+- ✅ [Completed feature/component]
+- ✅ [Another deliverable]
+- ⚠️ [Partially complete item]
+- 📋 [Planned but not started]
+
+**Tools Used**: [Tool 1] ([version]), [Tool 2] ([version])
+**Human Time**: ~[X] [minutes/hours/days] ([activities: design, coding, testing, etc.])
+**AI Time**: ~[X] [minutes/hours/days] ([activities: code generation, debugging, etc.])
+**Commit**: [7+ character git hash]
+
+**Notes**:
+- [Context about key decisions]
+- [Challenges encountered and how they were solved]
+- [Lessons learned for future work]
+- [Any interesting AI interactions or outcomes]
+
+---
+```
+
+---
+
+## Entries
+
+### [YYYY-MM-DD]: Project Setup
+
+**Phase**: Conceptualization, Analysis, Implementation
+
+| Role | Human Contribution | AI Contribution |
+|------|-------------------|------------------|
+| Conceptualization  | Principal - Project vision, requirements | Support - Answered questions about tech stack |
+| Analysis           | Principal - Chose React + TypeScript | Support - Provided framework comparisons |
+| Implementation     | Equal - Set up project structure | Equal - Generated initial config files |
+| Validation         | Principal - Verified build, tested setup | Support - Debugged config issues |
+
+**Deliverables**:
+- ✅ React + TypeScript project initialized
+- ✅ Vite build configuration
+- ✅ ESLint + Prettier setup
+- ✅ Git repository initialized
+
+**Tools Used**: Claude Code (Sonnet 4.5), Vite documentation
+**Human Time**: ~30 minutes (decision-making, setup verification)
+**AI Time**: ~10 minutes (config generation)
+**Commit**: `a1b2c3d`
+
+**Notes**:
+- Evaluated multiple frameworks before choosing React
+- AI helped troubleshoot initial build errors
+- Human made final decision on tooling
+
+---
+
+## Future Entries Template
+
+Copy this template for new entries:
+
+```markdown
+### YYYY-MM-DD: [Feature/Task Name]
+
+**Phase**: [List phases involved]
+
+| Role | Human Contribution | AI Contribution |
+|------|-------------------|------------------|
+| Conceptualization  | [Role] - [Description] | [Role] - [Description] |
+| Analysis           | [Role] - [Description] | [Role] - [Description] |
+| Implementation     | [Role] - [Description] | [Role] - [Description] |
+| Validation         | [Role] - [Description] | [Role] - [Description] |
+
+**Deliverables**:
+- ✅ [Deliverable 1]
+- ✅ [Deliverable 2]
+
+**Tools Used**: [List tools]
+**Human Time**: ~[Time] ([Activities])
+**AI Time**: ~[Time] ([Activities])
+**Commit**: [hash]
+
+**Notes**:
+- [Context and decisions]
+
+---
+```
+
+---
+
+## Statistics
+
+### By Phase
+
+| Phase | Human % | AI % | Dominant |
+|-------|---------|------|----------|
+| Conceptualization | [%] | [%] | [Human/AI] |
+| Analysis | [%] | [%] | [Human/AI] |
+| Implementation | [%] | [%] | [Human/AI] |
+| Validation | [%] | [%] | [Human/AI] |
+
+### By Feature Type
+
+| Feature Type | Count | Human % | AI % |
+|--------------|-------|---------|------|
+| Frontend | [N] | [%] | [%] |
+| Backend | [N] | [%] | [%] |
+| Infrastructure | [N] | [%] | [%] |
+| Documentation | [N] | [%] | [%] |
+
+### Time Distribution
+
+| Category | Total Hours | % of Total |
+|----------|-------------|------------|
+| Human Time | [hrs] | [%] |
+| AI Time | [hrs] | [%] |
+| **Total** | **[hrs]** | **100%** |
+
+---
+
+## Integration Notes
+
+### Git Workflow
+
+- Update this file before committing code changes
+- Reference commit hashes in entries
+- Use conventional commit messages for easier tracking
+
+### README Integration
+
+Add to your project README:
+
+```markdown
+## Attribution
+
+This project uses AI-assisted development with ethical attribution tracking.
+
+**Overall Breakdown**:
+- Human: [X]%
+- AI: [X]%
+
+See [AI-HUMAN-ATTRIBUTION.md](./AI-HUMAN-ATTRIBUTION.md) for detailed contribution logs.
+```
+
+### CI/CD Integration (Optional)
+
+Consider adding a pre-commit hook or CI check to remind attribution updates when code changes.
+
+---
+
+## Meta
+
+**Attribution System Version**: 1.0.0
+**Template Last Updated**: 2025-01-15
+**Based On**: AI-Human Attribution Tracking Skill
+
+**Purpose**: This log maintains transparent records of AI-assisted development, ensuring ethical attribution and helping track the evolution of human-AI collaboration in software development.
+
+---
+
+## Questions or Issues?
+
+Refer to:
+- [SKILL.md](./SKILL.md) - Skill overview
+- [TEMPLATE_USER_GUIDE.md](./TEMPLATE_USER_GUIDE.md) - Detailed usage guide
+- [TEMPLATE_API_REFERENCE.md](./TEMPLATE_API_REFERENCE.md) - Technical specification
+
+**Happy ethical coding! 🎯**
